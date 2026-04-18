@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promt of Fun — генератор шуточных промтов для ИИ</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>Promt of Fun</h1>
+            <p class="subtitle">Нажми кнопку и получи безумный промт для ИИ</p>
+        </header>
+
+        <section class="card" id="card">
+            <p class="prompt" id="prompt">Здесь появится случайный промт. Жми «Сгенерировать»!</p>
+        </section>
+
+        <div class="buttons">
+            <button id="generate" class="btn btn-primary">🎲 Сгенерировать</button>
+            <button id="copy" class="btn btn-secondary" disabled>📋 Скопировать</button>
+        </div>
+
+        <p class="status" id="status"></p>
+
+        <footer>
+            <span id="counter"></span>
+        </footer>
+    </main>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
