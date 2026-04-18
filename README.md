@@ -9,7 +9,20 @@
 - **Backend:** Python 3.9+, FastAPI, Uvicorn
 - **Frontend:** HTML + CSS + ванильный JavaScript (никакой сборки)
 
-## Запуск локально
+## Запуск в Docker
+
+Самый простой способ — собрать и запустить контейнер:
+
+```bash
+docker build -t promtofun .
+docker run --rm -p 8000:8000 --name promtofun promtofun
+```
+
+Затем открой [http://localhost:8000](http://localhost:8000).
+
+Остановить: `docker stop promtofun` (флаг `--rm` автоматически удалит контейнер).
+
+## Запуск локально (без Docker)
 
 ### 1. Склонировать репозиторий
 
@@ -51,6 +64,8 @@ uvicorn main:app --reload
 ├── main.py              # FastAPI-приложение
 ├── prompts.py           # Большой список шуточных промтов
 ├── requirements.txt     # Python-зависимости
+├── Dockerfile           # Сборка контейнера
+├── .dockerignore        # Что не попадает в образ
 └── static/
     ├── index.html       # Страница
     ├── style.css        # Стили
